@@ -12,6 +12,8 @@ cTest = mpu.CaffeTest.from_model(net_prototxt_file, net_caffemodel_file, gpu_id=
 Setup the network
 input image size: imH, imW
 crop image size:  cropH, cropW
+opNames: the layer whose output is the prediction or if the goal is just to extract features
+         then layernames whose features should be extracted. 
 '''
 cTest.setup_network(opNames=['fc8'], imH=256, imW=256, cropH=227,
                    cropW=227, batchSz=100,
