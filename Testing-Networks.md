@@ -7,7 +7,8 @@ An example that tests AlexNet.
 ```python
 import my_pycaffe_utils as mpu
 #Initialize the testing object
-cTest = mpu.CaffeTest.from_model(net_prototxt_file, net_caffemodel_file, gpu_id=0)
+cTest = mpu.CaffeTest.from_model(net_prototxt_file, net_caffemodel_file,
+        gpu_id=0, lmdbTest='/path/to/test_lmdb')
 '''
 Setup the network
 input image size: imH, imW
