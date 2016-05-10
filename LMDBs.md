@@ -14,3 +14,5 @@ keys = db.get_key_all()
 #By default we get a value and label as the output
 val, label = db.read_key(key)
 ```
+
+##Initialize multiple DBs
